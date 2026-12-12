@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Choose Your Plan | Pricing</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+        <header>
+            <p class="eyebrow">SIMPLE PLANS. BIG POSSIBILITIES.</p>
+            <h1>Choose Your Perfect Plan</h1>
+            <p class="subtitle">
+                Find the right plan for your goals. Start small and grow with us.
+            </p>
+        </header>
+
+        <div class="billing">
+            <button id="monthly" class="active"
+                type="button" aria-pressed="true">Monthly</button>
+            <button id="yearly"
+                type="button" aria-pressed="false">Yearly</button>
+            <span class="save-label">Save up to 20%</span>
+        </div>
+
+        <section class="pricing-grid" aria-label="Pricing plans">
+
+            <article class="card">
+                <div class="plan-icon">🌱</div>
+                <h2>Starter</h2>
+                <p class="description">Perfect for getting started.</p>
+
+                <div class="price-area">
+                    <span class="currency">₹</span>
+                    <span class="price"
+                        data-monthly="199"
+                        data-yearly="1910">199</span>
+                </div>
+                <p class="unit">per month</p>
+
+                <ul>
+                    <li>✓ Basic features</li>
+                    <li>✓ Personal workspace</li>
+                    <li>✓ 5 projects</li>
+                    <li>✓ Email support</li>
+                    <li>✓ Basic updates</li>
+                </ul>
+
+                <button class="choose-btn" type="button"
+                    data-plan="Starter">Choose Starter</button>
+            </article>
+
+            <article class="card popular">
+                <span class="ribbon">POPULAR</span>
+                <div class="plan-icon">🚀</div>
+                <h2>Professional</h2>
+                <p class="description">For people ready to grow.</p>
+
+                <div class="price-area">
+                    <span class="currency">₹</span>
+                    <span class="price"
+                        data-monthly="499"
+                        data-yearly="4790">499</span>
+                </div>
+                <p class="unit">per month</p>
+
+                <ul>
+                    <li>✓ Everything in Starter</li>
+                    <li>✓ Unlimited projects</li>
+                    <li>✓ Advanced tools</li>
+                    <li>✓ Priority support</li>
+                    <li>✓ Regular updates</li>
+                </ul>
+
+                <button class="choose-btn" type="button"
+                    data-plan="Professional">Choose Professional</button>
+            </article>
+
+            <article class="card">
+                <div class="plan-icon">👑</div>
+                <h2>Team</h2>
+                <p class="description">For teams with big ideas.</p>
+
+                <div class="price-area">
+                    <span class="currency">₹</span>
+                    <span class="price"
+                        data-monthly="999"
+                        data-yearly="9590">999</span>
+                </div>
+                <p class="unit">per month</p>
+
+                <ul>
+                    <li>✓ Everything in Professional</li>
+                    <li>✓ Team collaboration</li>
+                    <li>✓ Shared workspace</li>
+                    <li>✓ Dedicated support</li>
+                    <li>✓ Premium updates</li>
+                </ul>
+
+                <button class="choose-btn" type="button"
+                    data-plan="Team">Choose Team</button>
+            </article>
+
+        </section>
+
+        <p id="message" role="status" aria-live="polite"></p>
+        <footer>Simple pricing. No hidden surprises. 💜</footer>
+    </main>
+
+</body>
+</html>

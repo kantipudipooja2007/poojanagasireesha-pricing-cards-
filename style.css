@@ -1,0 +1,249 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #e6eaff, #fce8f2);
+    color: #26334a;
+    min-height: 100vh;
+    padding: 50px 20px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.eyebrow {
+    color: #7559bc;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: clamp(30px, 5vw, 43px);
+    color: #293454;
+}
+
+.subtitle {
+    color: #737d91;
+    margin-top: 12px;
+}
+
+.billing {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.billing button {
+    padding: 11px 24px;
+    border: 1px solid #d9d9e8;
+    border-radius: 25px;
+    background: white;
+    color: #59627a;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.billing button.active {
+    background: #6651ad;
+    color: white;
+    border-color: #6651ad;
+}
+
+.save-label {
+    background: #d9f5e6;
+    color: #28734f;
+    padding: 8px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    align-items: center;
+}
+
+.card {
+    position: relative;
+    background: white;
+    padding: 32px 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(42, 48, 90, 0.08);
+    border: 2px solid transparent;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 35px rgba(42, 48, 90, 0.16);
+}
+
+.card.popular {
+    border-color: #8066d2;
+    transform: scale(1.04);
+}
+
+.card.popular:hover {
+    transform: scale(1.04) translateY(-6px);
+}
+
+.ribbon {
+    position: absolute;
+    top: 0;
+    right: 20px;
+    background: #8066d2;
+    color: white;
+    padding: 8px 14px;
+    font-size: 11px;
+    font-weight: bold;
+    border-radius: 0 0 10px 10px;
+}
+
+.plan-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.card h2 {
+    font-size: 23px;
+    color: #303b5b;
+}
+
+.description {
+    color: #9299a8;
+    font-size: 14px;
+    margin: 8px 0 22px;
+}
+
+.price-area {
+    display: flex;
+    align-items: flex-start;
+    gap: 3px;
+    color: #6651ad;
+}
+
+.currency {
+    font-size: 21px;
+    margin-top: 9px;
+}
+
+.price {
+    font-size: 43px;
+    font-weight: bold;
+}
+
+.unit {
+    color: #9299a8;
+    font-size: 13px;
+    margin-bottom: 23px;
+}
+
+.card ul {
+    list-style: none;
+    border-top: 1px solid #edf0f5;
+    padding-top: 20px;
+}
+
+.card li {
+    padding: 9px 0;
+    font-size: 14px;
+    color: #626d82;
+}
+
+.choose-btn {
+    width: 100%;
+    margin-top: 25px;
+    padding: 13px;
+    border: 1px solid #6651ad;
+    background: white;
+    color: #6651ad;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.choose-btn:hover,
+.popular .choose-btn {
+    background: #6651ad;
+    color: white;
+}
+
+button:focus-visible {
+    outline: 3px solid #e5a33c;
+    outline-offset: 3px;
+}
+
+#message {
+    text-align: center;
+    color: #6651ad;
+    margin-top: 25px;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    margin-top: 45px;
+    color: #858da0;
+    font-size: 14px;
+}
+
+@media (max-width: 800px) {
+    .pricing-grid {
+        grid-template-columns: 1fr;
+        max-width: 480px;
+        margin: auto;
+    }
+
+    .card.popular {
+        order: -1;
+        transform: none;
+    }
+
+    .card.popular:hover {
+        transform: translateY(-6px);
+    }
+}
+
+@media (max-width: 380px) {
+    body {
+        padding: 30px 12px;
+    }
+
+    .card {
+        padding: 25px 18px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+    }
+
+    .card:hover,
+    .card.popular:hover {
+        transform: none;
+    }
+}
